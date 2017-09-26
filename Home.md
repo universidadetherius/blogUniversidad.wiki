@@ -14,3 +14,5 @@ Welcome to the blogUniversidad wiki!
 * [d3-js Slack Channel](https://d3js.slack.com) ([Invite](https://d3-slackin.herokuapp.com/))
 * [d3-js Gitter Channel](https://gitter.im/d3/d3)
 * d3-js IRC Channel => #d3.js on irc.freenode.net
+
+![hello](http://vignette4.wikia.nocookie.net/narutofanones/images/8/8d/UchihaItachi.png/revision/latest?cb=20121008023450&path-prefix=es)
